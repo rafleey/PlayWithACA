@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎮 Asyiknya Belajar! - Huruf & Angka</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="cloud cloud1">☁️</div>
+        <div class="cloud cloud2">☁️</div>
+        <div class="cloud cloud3">☁️</div>
+        <div class="star star1">⭐</div>
+        <div class="star star2">⭐</div>
+        <div class="star star3">⭐</div>
+        <div class="balloon balloon1">🎈</div>
+        <div class="balloon balloon2">🎈</div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <h1 class="logo">🎮 Asyiknya Belajar!</h1>
+            <div class="mascot">🦁</div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <button class="nav-btn active" data-section="alphabet">
+            <span class="nav-icon">🔤</span>
+            <span>Huruf</span>
+        </button>
+        <button class="nav-btn" data-section="numbers">
+            <span class="nav-icon">🔢</span>
+            <span>Angka</span>
+        </button>
+        <button class="nav-btn" data-section="colors">
+            <span class="nav-icon">🎨</span>
+            <span>Warna</span>
+        </button>
+        <button class="nav-btn" data-section="games">
+            <span class="nav-icon">🎯</span>
+            <span>Permainan</span>
+        </button>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+        
+        <!-- Alphabet Section -->
+        <section id="alphabet" class="section active">
+            <div class="section-header">
+                <h2 class="section-title bounce">🔤 Yuk, Belajar Huruf!</h2>
+                <p class="section-subtitle">Klik setiap hurufnya untuk dengar suaranya ya! 😊</p>
+            </div>
+            
+            <div class="alphabet-grid" id="alphabetGrid">
+                <!-- Dibuat oleh JavaScript -->
+            </div>
+
+            <div class="practice-box">
+                <h3>🎯 Waktunya Latihan!</h3>
+                <div class="practice-display" id="alphabetPractice">
+                    <div class="big-letter" id="practiceLetterDisplay">A</div>
+                    <button class="practice-btn" onclick="nextLetter()">
+                        Huruf Berikutnya! 👉
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Numbers Section -->
+        <section id="numbers" class="section">
+            <div class="section-header">
+                <h2 class="section-title bounce">🔢 Yuk, Belajar Angka!</h2>
+                <p class="section-subtitle">Ayo berhitung bersama! 1, 2, 3... 🎉</p>
+            </div>
+            
+            <div class="numbers-grid" id="numbersGrid">
+                <!-- Dibuat oleh JavaScript -->
+            </div>
+
+            <div class="practice-box">
+                <h3>🎯 Latihan Berhitung!</h3>
+                <div class="counting-game">
+                    <div class="counting-display" id="countingDisplay">
+                        <!-- Dibuat oleh JavaScript -->
+                    </div>
+                    <button class="practice-btn" onclick="nextCounting()">
+                        Hitung Lagi! 🔄
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Colors Section -->
+        <section id="colors" class="section">
+            <div class="section-header">
+                <h2 class="section-title bounce">🎨 Yuk, Belajar Warna!</h2>
+                <p class="section-subtitle">Ayo kenali warna-warni yang indah! 🌈</p>
+            </div>
+            
+            <div class="colors-grid" id="colorsGrid">
+                <!-- Dibuat oleh JavaScript -->
+            </div>
+
+            <div class="practice-box">
+                <h3>🎯 Tebak Warna!</h3>
+                <div class="color-practice">
+                    <div class="color-question" id="colorQuestion">
+                        <p>Ayo tebak, ini warna apa ya? 🤔</p>
+                        <div class="mystery-color" id="mysteryColor"></div>
+                    </div>
+                    <div class="color-options" id="colorOptions">
+                        <!-- Dibuat oleh JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Games Section -->
+        <section id="games" class="section">
+            <div class="section-header">
+                <h2 class="section-title bounce">🎯 Permainan Seru!</h2>
+                <p class="section-subtitle">Ayo bermain sambil belajar! 🎮</p>
+            </div>
+
+            <div class="games-grid">
+                <div class="game-card" onclick="startMemoryGame()">
+                    <div class="game-icon">🧠</div>
+                    <h3>Memori Huruf</h3>
+                    <p>Cocokkan huruf yang sama!</p>
+                    <button class="game-start-btn">Mulai Main! 🎮</button>
+                </div>
+
+                <div class="game-card" onclick="startQuizGame()">
+                    <div class="game-icon">❓</div>
+                    <h3>Kuis Cepat</h3>
+                    <p>Uji pengetahuanmu!</p>
+                    <button class="game-start-btn">Mulai Kuis! 📝</button>
+                </div>
+
+                <div class="game-card" onclick="startTracingGame()">
+                    <div class="game-icon">✏️</div>
+                    <h3>Tebalkan Huruf</h3>
+                    <p>Latihan menulis huruf!</p>
+                    <button class="game-start-btn">Ayo Coba! ✨</button>
+                </div>
+
+                <div class="game-card" onclick="startCountingGame()">
+                    <div class="game-icon">🔢</div>
+                    <h3>Hitung Benda</h3>
+                    <p>Ada berapa benda ya?</p>
+                    <button class="game-start-btn">Ayo Hitung! 👀</button>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Modal for Games -->
+    <div id="gameModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">✖️</button>
+            <div id="gameContent">
+                <!-- Konten game akan dimuat di sini -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Animation -->
+    <div id="successAnimation" class="success-animation">
+        <div class="success-content">
+            <div class="success-emoji">🎉</div>
+            <h2 id="successTitle">Hebat!</h2>
+            <p class="success-message" id="successMessage">Kamu Pintar Sekali!</p>
+        </div>
+    </div>
+
+    <!-- Sound Toggle -->
+    <button class="sound-toggle" onclick="toggleSound()" id="soundToggle">
+        🔊
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
